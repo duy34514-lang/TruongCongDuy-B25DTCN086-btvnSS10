@@ -1,0 +1,10 @@
+#thang_cha {
+    display: flex;
+    /* flex-direction: column-reverse; */
+    /* justify-content: space-between; */
+    border: 1px solid black;
+    flex-wrap: nowrap;
+}
+.item_1 {
+    flex-grow: 1;
+}
